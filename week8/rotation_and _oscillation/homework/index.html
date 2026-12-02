@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time and oscillation</title>
+</head>
+
+<body>
+
+    <header>
+       Time and oscillation
+    </header>
+
+    <main>
+        <h1>
+       Time and oscillation
+        </h1>
+        
+        Inspired by the homework example, I decided to create a double pendulum that is connected and play around with the jumper (other performing shape) to make the movement more visually appealing and interesting.
+
+
+        <img src="images/step 1-time.png" alt="step1">
+
+        I started by creating a second arm and set the origin to the end of the first part of the pendulum to make them connected. 
+
+        <img src="images/step 2-time.png" alt="step2">
+
+        To make things more interesting, I decided to add a trail (line) that maps out the motion of the swings.
+        <img src="images/step 3-time.png" alt="step3">
+        I centered the pendulum and set the interval to every 500 milliseconds (changeVelocity, 500) so I could be more intentional with the visual countdown ring before it moves (with help from Claude Code). 
+        
+        <img src="images/step 4-time.png" alt="step4">
+        To explore the organic shape of of the jumper, I explored the noise() function to make the shape appear wobbly, and ran through Claude to make it look natural and organic. 
+
+        <img src="images/step 5-time.png" alt="step5">
+        To add transparency and more color changes to the trail, I ran through claude and figured out a way of achieving this type of visual. Basically, the trail was cut into smaller pieces and for each piece, the color hue and transparency changes by using (pHue + k*1.5) and assigning a fade of transparency from 1 to 0 (1 being non-transparent, 0 being transparent). 
+
+        <img src="images/step 5-time.png" alt="step5">
+        To add transparency and more color changes to the trail, I ran through claude and figured out a way of achieving this type of visual. Basically, the trail was cut into smaller pieces and for each piece, the color hue and transparency changes by using (pHue + k*1.5) and assigning a fade of transparency from 1 to 0 (1 being non-transparent, 0 being transparent). 
+
+         <img src="images/step 6-time.png" alt="step6">
+        After playing around with the settings, I decided to sync the jumper’s color with the bolbs of the pendulum it moves for a more interesting visual effect. 
+
+    
+</body>
+</html>
