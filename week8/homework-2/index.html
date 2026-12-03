@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pattern, rhythm, movement</title>
+</head>
+
+<body>
+
+    <header>
+       Pattern, rhythm, movement
+    </header>
+
+    <main>
+        <h1>
+       Pattern, rhythm, movement
+        </h1>
+        
+       Inspired by the movie Matrix, I decided to recreate the Matrix scene that creates a looping visual of green numbers of 0s to 1s with glitching, coding aesthetics.
+
+       <h1>Problems and solutions</h1>
+
+<ol>
+  <li>
+    <strong>The squares were in the wrong place.</strong>
+    When I changed circle() to square(), the squares were shifted
+    down and to the right. That's because squares are drawn from their top-left corner,
+    while circles are drawn from their centre.
+    <p><em>Solution:</em> I added rectMode(CENTER) so squares are drawn from their centre too.</p>
+  </li>
+
+  <li>
+    <strong>The colours didn't look like the Matrix.</strong>
+    My first colours went from blue to pink.
+    <p><em>Solution:</em> I changed the hue range to 100–140 so every colour is a shade of green,
+    and made the background almost black.</p>
+  </li>
+
+  <li>
+    <strong>The pattern looked flat.</strong>
+    All the squares had the same brightness, so nothing stood out.
+    <p><em>Solution:</em> I used noise to change the brightness and saturation too,
+    so some parts fade into the dark and others glow.</p>
+  </li>
+
+  <li>
+    <strong>The numbers flickered way too fast.</strong>
+    When I used random() to pick 0 or 1, every number changed every single frame,
+    which looked messy.
+    <p><em>Solution:</em> I used round(noise(...)) instead,
+    so the numbers flip only every now and then.</p>
+  </li>
+
+  <li>
+    <strong>The numbers weren't lined up in the grid.</strong>
+    Text is normally drawn from its bottom-left corner.
+    <p><em>Solution:</em> I added textAlign(CENTER, CENTER)
+    so each number sits in the middle of its spot.</p>
+  </li>
+
+  <li>
+    <strong>Different-sized numbers didn't look like the movie.</strong>
+    <p><em>Solution:</em> I set one size for all of them with textSize(16)
+    and let the brightness create the variety instead.</p>
+  </li>
+</ol>
+
+<h1>The most interesting problem</h1>
+<p>The most interesting problem was choosing whether each spot shows a 0 or a 1. My first idea was random(), because it gives a different number each time. But draw() runs about 60 times a second, so every number changed 60 times a second. The whole screen buzzed like static on a TV instead of looking like computer code. I wanted the numbers to stay still most of the time and only change once in a while like in the movie.</p>
+ <img src="images/pattern-glitch.png" alt="step1">
+<p>To fix it, I used Claude and realized that I’m able to use noise() instead of random(). Noise also gives numbers between 0 and 1, but it changes smoothly instead of jumping around. I fed it the position of each spot and the time, and then used round() to turn the result into a 0 or a 1: anything under 0.5 becomes 0, and anything 0.5 or more becomes 1. Because the noise changes slowly, each number stays the same for a while and then flips. Because each spot reads a different part of the noise, they flip at different times. This made the screen feel alive without being messy, and taught me that random isn't always the best way to make something look natural.
+</p>
+ <img src="images/pattern-step5.png" alt="step2">
+    
+</body>
+</html>
