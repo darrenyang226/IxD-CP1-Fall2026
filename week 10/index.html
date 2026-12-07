@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive System with UI</title>
+</head>
+
+<body>
+
+    <header>
+       Interactive System with UI
+    </header>
+
+    <main>
+        <h1>
+       Interactive System with UI
+        </h1>
+        
+      Inspired by thein-class demonstration, I decided to create a pond ecosystem that contains tadpoles, frogs, and flies. This is how it works:
+
+
+      <h3>UML diagram</h3>
+     <img src="images/UML diagram-pond.png" alt="step1">
+   
+    I modified the UML diagram with lotus as a factor that determines whether there is space for more tadpoles to turn into frogs, and for frogs to land and hop between leaves. If there isn’t enough space, the tadpoles won’t turn into frogs.
+     <h3>Flow chart</h3>
+     <img src="images/flow chart.png" alt="step2">
+   
+   Here’s the flow chart that explains how the system works, including how users can manually add flies, tadpoles, and leaves up to a certain number. 
+    
+   <h3>Overview</h3>
+     <img src="images/flow chart.png" alt="step3">
+   
+  Each class from the UML lives in its own file. Amphibian and Fly extend LivingThing, so they share pos, size, isAlive, grow() and die(). A tadpole and a frog are the same Amphibian object at different life stages, and its shape attribute decides which one it is. Note: The final codes have been revised, polished, and achieved with the assistant of Claude Code.
+
+  <h3>1.Pond</h3>
+     <img src="images/pond.png" alt="step4">
+   
+  The pond is a side view. The water's location, size and depth set where it is drawn. surfaceAt(x) gives the wavy surface height, and every other class uses it to decide what counts as underwater, at the surface or in the air.
+
+  <h3>2. How tadpoles become frogs</h3>
+     <img src="images/tadpole.png" alt="step5">
+     <img src="images/metamorphose.png" alt="step6">
+A tadpole starts as a small black dot that wanders underwater using Perlin noise. Its age goes up every frame, and the dot slowly gets bigger. Once age reaches maturityAge, it swims toward the nearest lotus leaf with a free seat. When it reaches the surface under that leaf, metamorphose() turns it into a green square, and it jumps onto the leaf.
+
+<h3>3. How frogs eat flies that get near</h3>
+     <img src="images/hunt.png" alt="step7">
+     <img src="images/eat_and_lay.png" alt="step8">
+Each frame, hunt() checks the distance to every fly. If one is within the frog's reach (4× its size), eat() removes the fly, draws a tongue toward it and lowers the frog's hunger. After eating, the frog waits a short cooldown before it can eat again.
+The frog's hunger rises every frame. A hungry frog turns yellow and may hop to the leaf closest to a fly, and at full hunger it starves. After every 3 flies, the frog lays a new tadpole, which keeps the life cycle going.
+
+<h3>4. How the lotus leaves matter</h3>
+     <img src="images/lotus.png" alt="step9">
+Frogs can only live on lotus leaves, so the leaves limit how many frogs the pond can hold. Each leaf has 1 or 2 seats depending on its width. A grown tadpole can't become a frog until some leaf has a free seat, and a frog jumping to another leaf saves its seat there before it takes off.
+The leaves drift on a Perlin-noise breeze and ride the waves. A sitting frog copies its seat's position every frame, so it floats along with its leaf.
+
+<h3>5. Final design</h3>
+     <img src="images/Final.png" alt="step10">
+Here's the final design. <p>Click here to <a href="https://editor.p5js.org/yyang199/sketches/yCHQEx0oM" target="_blank">view</a> file</p>
+
+
+</body>
+</html>
