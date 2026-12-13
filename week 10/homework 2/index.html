@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Represent natural forces</title>
+</head>
+
+<body>
+
+    <header>
+       Represent natural forces
+    </header>
+
+    <main>
+        <h1>
+     Represent natural forces
+        </h1>
+     <img src="images/pond system.gif" alt="Animated GIF">
+      <p>Click here to <a href="https://editor.p5js.org/yyang199/sketches/yCHQEx0oM" target="_blank">view</a> file</p>
+
+       For this assignment, I tried to emaulate nature as close as possible. Tadpoles grow into frogs, frogs live on floating lotus leaves and catch flies, and well-fed frogs lay new tadpoles, so the pond keeps itself going.
+    
+   <h3>Use vector to represent the force</h3>
+         <img src="images/Final.png" alt="step 1">
+     <ol>
+  <li><strong>Frog:</strong> The frog only extends its tongue when a fly gets too close. When it catches the fly, the fly disappears, and a pink tongue-like line shoots toward the fly's previous position. When the frog ribbits, a white circle on its belly expands to represent its body filling with air.</li>
+
+  <li><strong>Lotus:</strong> The lotus floats on the water's surface and sinks slightly when a frog hops onto it, demonstrating the effect of weight and force.</li>
+
+  <li><strong>Tadpoles:</strong> Tadpoles are represented by black circles with wiggling tails to indicate swimming motion.</li>
+
+  <li><strong>Pond Water:</strong> The pond is represented by a body of water with a changing surface to indicate liquid movement and flow.</li>
+
+  <li><strong>Pond Ground:</strong> The pond floor is represented by a mud-colored surface with no interactive movement, helping viewers distinguish the static bottom of the pond from the moving water above it.</li>
+
+  <li><strong>Fly:</strong> The fly is represented by a small dot with rapidly flapping wings to distinguish it from other objects and communicate its fast flying motion.</li>
+</ol>
+   
+ <h3>Add UI controls </h3>
+     <img src="images/pond ui.png" alt="step4">
+   
+The UI lets you look closely at any living thing and add new ones by hand, and it always shows when something was added.
+
+<ol>
+  <li><strong>Hover to See Details:</strong> When the mouse hovers over a creature, a thin ring circles it, and a small white card displays its details. A tadpole shows its age and how close it is to growing up (or "grown: looking for a free lotus leaf"). A frog shows its age, hunger level, and how many flies it has eaten. A fly shows its altitude above the water and its age. A lotus leaf shows its width and how many of its seats are occupied.</li>
+
+  <li><strong>Click to Add:</strong> Clicking the water adds a tadpole, while clicking the sky adds a small swarm of three flies. Every click leaves a dark ring that grows and fades at the clicked location, making it clear that the new creature was manually added rather than born within the simulation.</li>
+
+  <li><strong>L Key for Leaves:</strong> Pressing the L key drops a new lotus leaf at the mouse position, accompanied by a splash and a small dip in the water, as long as there is enough room on the surface.</li>
+
+  <li><strong>Info Box:</strong> The top-left information box displays live counts of tadpoles, frogs, flies, and lotus leaves, along with the controls. When something cannot be added because the pond is full, there is no room for another leaf, or the maximum number of flies has been reached, a short orange message appears in the box instead of allowing the action to fail silently.</li>
+</ol>
+
+
+
+</body>
+</html>
