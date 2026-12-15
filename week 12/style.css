@@ -1,0 +1,120 @@
+
+/* General styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111111;
+    line-height: 1.7;
+}
+
+.documentation {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+
+/* Header */
+.page-header {
+    margin-bottom: 70px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin: 0;
+    color: #111111;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #777777;
+    margin-top: 4px;
+}
+
+.disclaimer {
+    font-size: 13px;
+    color: #999999;
+    margin-top: 25px;
+}
+
+/* Documentation sections */
+.step {
+    margin-bottom: 75px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #111111;
+    margin-bottom: 18px;
+    letter-spacing: -0.5px;
+}
+
+.step p {
+    font-size: 16px;
+    color: #777777;
+    margin: 0 0 14px;
+    max-width: 760px;
+}
+
+/* Images */
+.step img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 30px;
+    border-radius: 4px;
+    object-fit: contain;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #eeeeee;
+    padding-top: 25px;
+    margin-top: 80px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #999999;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    .documentation {
+        padding: 45px 22px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .step p {
+        font-size: 15px;
+    }
+
+    .step {
+        margin-bottom: 55px;
+    }
+}
+
+/* Video */
+.step-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 30px;
+    border-radius: 4px;
+    object-fit: contain;
+}

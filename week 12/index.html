@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aerchords - Project Documentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="documentation">
+
+        <header class="page-header">
+            <h1>Aerchords</h1>
+            <p class="subtitle">Playing Chords with Hand Gestures</p>
+            <p class="disclaimer">Disclaimer: This project was developed with assistance from Claude AI.</p>
+        </header>
+
+        <section class="step">
+            <h2>01. Initial Planning</h2>
+            <p>
+                I started by outlining the concept for Aerchords, an interactive musical
+                experience that allows users to play chords through hand gestures.
+                The idea is to use hand movements to control both the chords being
+                played and their volume.
+            </p>
+            <p>
+                For the interface, I envisioned a minimal layout that prominently
+                displays the currently playing chords and provides visual feedback
+                on hand tracking. I also wanted to explore a sound wave visualization
+                that responds to the vertical movement of the hands.
+            </p>
+            <img src="images/aerchord-plan.png" alt="Initial project planning">
+        </section>
+
+        <section class="step">
+            <h2>02. Interface Sketch</h2>
+            <p>
+                I sketched out an initial interface to visualize how the experience
+                would look and how users would interact with it. The sketch helped
+                establish the layout, visual hierarchy, and key elements I wanted
+                to include in the final prototype.
+            </p>
+            <img src="images/sketch_aerchords.jpg" alt="Initial interface sketch">
+        </section>
+
+        <section class="step">
+            <h2>03. Training an ML Model with Teachable Machine</h2>
+            <p>
+                I initially experimented with Google's Teachable Machine to train
+                a custom model that could recognize different hand gestures.
+                I collected training samples for different poses and tested how
+                accurately the model could identify them.
+            </p>
+            <video class="step-video" autoplay muted loop playsinline>
+                 <source src="images/ML_training-C_chord.mp4" type="video/mp4">
+                 Your browser does not support HTML video.
+            </video>
+        </section>
+
+        <section class="step">
+            <h2>04. Challenges with Teachable Machine</h2>
+            <p>
+                After testing, I found that Teachable Machine struggled to consistently
+                recognize the gestures, resulting in relatively low confidence scores.
+                This was potentially due to insufficient training samples and the
+                difficulty in recognizing specific hand poses and movements as hand gestures are not prominently displayed.
+            </p>
+            <video class="step-video" autoplay muted loop playsinline>
+                 <source src="images/teachable_machine_confidence.mp4" type="video/mp4">
+                 Your browser does not support HTML video.
+            </video>
+        </section>
+
+        <section class="step">
+            <h2>05. Switching to ML5.js HandPose</h2>
+            <p>
+                I decided to explore the ML5.js HandPose model that was demonstrated in class instead of continuing
+                with Teachable Machine. Using its existing hand-tracking capabilities (21 points per hand),
+                I was able to make it track number of fingers raised much more accurratly and added visual indicators, such as lines between dots
+                representing key points on the hands, to provide real-time feedback.
+            </p>
+            <img src="images/code_hand_mapping.png" alt="ML5.js code_hand_mapping tracking">
+            <img src="images/p5js hand connect.png" alt="ML5.js HandPose tracking">
+        </section>
+
+        <section class="step">
+            <h2>06. Exploring Tone.js for Audio</h2>
+            <p>
+                To bring the musical experience to life, I explored Tone.js,
+                a JavaScript framework for creating and controlling audio in the browser.
+                It allowed me to experiment with generating musical chords and
+                connecting the audio output to the detected hand gestures.
+            </p>
+            <img src="images/tone.js_screenshot.png" alt="Tone.js audio implementation">
+        </section>
+
+        <section class="step">
+            <h2>07. Implementing the Interface with Claude AI</h2>
+            <p>
+                I used Claude AI to help translate my initial interface sketch
+                into a working UI prototype. By providing the sketch as a visual
+                reference, I was able to communicate my design intentions, generate
+                the initial implementation, and make further adjustments through
+                iterative feedback. Additionally, I've also tuned the sounds with the 
+                help of Claude in order to get smoother sounds that feel more instrumental. 
+            </p>
+            <video class="step-video" autoplay muted loop playsinline>
+                 <source src="images/aerchords.v1.mp4" type="video/mp4">
+                 Your browser does not support HTML video.
+            </video>
+        </section>
+
+        <footer>
+            <p>Aerchords — Interactive Music Experience</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
