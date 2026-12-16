@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aerchords - Project Documentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="documentation">
+
+        <header class="page-header">
+            <h1>Aerchords</h1>
+            <p class="subtitle">Playing Chords with Hand Gestures</p>
+            <p class="disclaimer">Disclaimer: This project was developed with assistance from Claude AI.</p>
+            <p>Click here to <a href="https://editor.p5js.org/yyang199/full/aG6oLKYMd" target="_blank">view</a> final design.</p>
+        </header>
+
+      <section class="step">
+            <h2>01. Less Arm Movement for Volume Adjustment</h2>
+
+            <p>
+                With my previous prototype, I got tired of constantly raising and
+                lowering my hands to create melodic notes, which was a critical
+                usability issue. After reviewing the code, I noticed that going
+                from silent to full volume required moving my palm across roughly
+                70% of the screen's height.
+            </p>
+
+            <p>
+                As a result, I adjusted the volume zones (top volume from 0.15 to
+                0.35, and bottom volume from 0.85 to 0.7), allowing users to adjust
+                the volume with less hand movement.
+            </p>
+
+            <img
+                src="images/aerchord-palm-raise-adjust.png"
+                alt="Updated hand movement and volume adjustment interface">
+        </section>
+
+        <section class="step">
+            <h2>02. Adding a Recording Option</h2>
+
+            <p>
+                To make the experience more functional as a tool, I added a
+                recording option that allows users to record their sessions,
+                with the ability to include microphone input.
+            </p>
+
+            <p>
+                I used Claude AI to help implement this feature, but noticed
+                significant background noise in the recordings. I then prompted
+                Claude to create an echo and noise reduction function to improve
+                the overall audio quality.
+            </p>
+
+            <img
+                src="images/aerchord-recording.png"
+                alt="Recording interface with microphone input option">
+        </section>
+
+    
+        <section class="step">
+            <h2>03. Final Design and What's Next</h2>
+
+            <p>
+                For this project, I plan to introduce and explore more features,
+                such as looping chords, different instruments, and an expanded
+                chord and sound library to make Aerchords more practical for
+                everyday use.
+            </p>
+
+            <video class="step-video" autoplay muted loop playsinline controls>
+                <source src="images/aerchords_v2_demo.mp4" type="video/mp4">
+                Your browser does not support HTML video.
+            </video>
+        </section>
+
+        <footer>
+            <p>Aerchords — Interactive Music Experience</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
